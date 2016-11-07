@@ -1,0 +1,1 @@
+PHP CodeSniffer yra skriptų rinkinys skirtas aptikti kodą, kuris neatitinka php coding style standartų. Šį įrankį turi naudoti kiekvienas save gerbiantis php programuotojas.
