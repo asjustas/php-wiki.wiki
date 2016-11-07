@@ -1,1 +1,1 @@
-Welcome to the php-wiki wiki!
+Visa informacija pateikiama tik mokymosi tikslais
