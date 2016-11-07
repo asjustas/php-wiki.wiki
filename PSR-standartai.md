@@ -1,0 +1,3 @@
+PHP Standard Recommendation (PSR) yra standartai, kuriuos išleido **PHP Framework Interop Group**. Šiais standartais siekiama išlaikyti vientisumą programiniame kode, t.y. kaip rašomos klasės, metodai, ciklai ir t.t. Taip pat bandoma rasti optimalius sprendimus dažnai pasitaikančioms problemos, kad kiekvienam frameworkui nereiktų išradinėti dviračio iš naujo. Standartus siūlo organizacijos nariai, o jei priimami arba atmetami balsavimo principu.
+
+plačiau apie standartus galite pasiskaityti http://www.php-fig.org/
